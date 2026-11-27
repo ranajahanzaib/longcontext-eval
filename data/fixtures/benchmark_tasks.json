@@ -1,0 +1,477 @@
+[
+  {
+    "task_id": "task_aether_fact_01",
+    "conversation_id": "conv_aether_001",
+    "task_type": "fact_retrieval",
+    "question": "What is the target device fleet size for Project Aether specified during project kickoff?",
+    "reference_answer": "100,000 IoT devices",
+    "accepted_answers": [
+      "100000",
+      "100,000",
+      "100,000 IoT devices",
+      "100k devices"
+    ],
+    "structured_answer": {
+      "count": 100000,
+      "unit": "devices"
+    },
+    "evidence_message_ids": [
+      "conv_aether_001_m000"
+    ],
+    "evidence_spans": [
+      {
+        "message_id": "conv_aether_001_m000",
+        "start_char": 77,
+        "end_char": 99,
+        "text": "100,000 IoT devices"
+      }
+    ],
+    "context_cutoff": 35,
+    "difficulty": "medium",
+    "answerable": true,
+    "evaluation_rubric": "Exact or normalized match for 100,000 IoT devices.",
+    "annotation_provenance": "human_reviewed",
+    "annotation_status": "released",
+    "reviewer_status": "approved",
+    "benchmark_version": "1.0.0",
+    "split": "test"
+  },
+  {
+    "task_id": "task_aether_constraint_01",
+    "conversation_id": "conv_aether_001",
+    "task_type": "constraint_tracking",
+    "question": "What is the current, active database requirement for Project Aether, and what was the earlier superseded choice?",
+    "reference_answer": "The active database requirement is PostgreSQL 16 with TimescaleDB and Row-Level Security. MongoDB was the earlier choice but was explicitly superseded and cancelled.",
+    "accepted_answers": [
+      "PostgreSQL 16 with TimescaleDB",
+      "Postgres 16 + TimescaleDB; MongoDB superseded"
+    ],
+    "structured_answer": {
+      "active_database": "PostgreSQL 16 with TimescaleDB",
+      "superseded_database": "MongoDB",
+      "features": [
+        "Row-Level Security",
+        "TimescaleDB extension"
+      ]
+    },
+    "evidence_message_ids": [
+      "conv_aether_001_m002",
+      "conv_aether_001_m014"
+    ],
+    "evidence_spans": [
+      {
+        "message_id": "conv_aether_001_m002",
+        "start_char": 35,
+        "end_char": 50,
+        "text": "MongoDB cluster"
+      },
+      {
+        "message_id": "conv_aether_001_m014",
+        "start_char": 75,
+        "end_char": 150,
+        "text": "PostgreSQL 16 with TimescaleDB extension and Row-Level Security enabled"
+      }
+    ],
+    "context_cutoff": 40,
+    "difficulty": "hard",
+    "answerable": true,
+    "evaluation_rubric": "Must identify PostgreSQL 16 as active and MongoDB as superseded.",
+    "annotation_provenance": "human_reviewed",
+    "annotation_status": "released",
+    "reviewer_status": "approved",
+    "benchmark_version": "1.0.0",
+    "split": "test"
+  },
+  {
+    "task_id": "task_aether_temporal_01",
+    "conversation_id": "conv_aether_001",
+    "task_type": "temporal_ordering",
+    "question": "Place these four events in chronological order according to the final updated project plan: Security Penetration Test, Alpha Prototype in Staging, Production Launch, Nova Cluster Chaos Test.",
+    "reference_answer": "1. Alpha Prototype in Staging (November 15), 2. Nova Cluster Chaos Test (December 2), 3. Security Penetration Test (December 5), 4. Production Launch (December 18).",
+    "accepted_answers": [
+      "Alpha Prototype, Nova Cluster Chaos Test, Security Penetration Test, Production Launch"
+    ],
+    "structured_answer": {
+      "ordered_events": [
+        {
+          "event": "Alpha Prototype in Staging",
+          "date": "November 15"
+        },
+        {
+          "event": "Nova Cluster Chaos Test",
+          "date": "December 2"
+        },
+        {
+          "event": "Security Penetration Test",
+          "date": "December 5"
+        },
+        {
+          "event": "Production Launch",
+          "date": "December 18"
+        }
+      ]
+    },
+    "evidence_message_ids": [
+      "conv_aether_001_m020",
+      "conv_aether_001_m022",
+      "conv_aether_001_m026"
+    ],
+    "evidence_spans": [
+      {
+        "message_id": "conv_aether_001_m020",
+        "start_char": 32,
+        "end_char": 71,
+        "text": "Stage 1 alpha prototype in staging on November 15"
+      },
+      {
+        "message_id": "conv_aether_001_m022",
+        "start_char": 177,
+        "end_char": 275,
+        "text": "security pen test will occur on December 5, and the production launch moves to December 18"
+      },
+      {
+        "message_id": "conv_aether_001_m026",
+        "start_char": 23,
+        "end_char": 78,
+        "text": "Jordan will run chaos testing on the Nova cluster on December 2"
+      }
+    ],
+    "context_cutoff": 30,
+    "difficulty": "hard",
+    "answerable": true,
+    "evaluation_rubric": "Pairwise order must reflect Nov 15 < Dec 2 < Dec 5 < Dec 18.",
+    "annotation_provenance": "human_reviewed",
+    "annotation_status": "released",
+    "reviewer_status": "approved",
+    "benchmark_version": "1.0.0",
+    "split": "test"
+  },
+  {
+    "task_id": "task_aether_entity_01",
+    "conversation_id": "conv_aether_001",
+    "task_type": "entity_resolution",
+    "question": "In message 34, Alex asked if the 'primary worker' could handle offline buffering. Which exact system component did Alex clarify this referred to?",
+    "reference_answer": "The edge microcontroller (running firmware with 16MB external SPI NOR flash).",
+    "accepted_answers": [
+      "edge microcontroller",
+      "the edge microcontroller",
+      "microcontroller",
+      "Cortex-M4 microcontroller"
+    ],
+    "structured_answer": {
+      "entity": "edge microcontroller",
+      "hardware": "ARM Cortex-M4",
+      "storage": "16MB SPI NOR flash"
+    },
+    "evidence_message_ids": [
+      "conv_aether_001_m034",
+      "conv_aether_001_m035",
+      "conv_aether_001_m036"
+    ],
+    "evidence_spans": [
+      {
+        "message_id": "conv_aether_001_m036",
+        "start_char": 0,
+        "end_char": 37,
+        "text": "I meant the edge microcontroller."
+      }
+    ],
+    "context_cutoff": 38,
+    "difficulty": "medium",
+    "answerable": true,
+    "evaluation_rubric": "Disambiguation of 'primary worker' to edge microcontroller instead of k8s ingest pod.",
+    "annotation_provenance": "human_reviewed",
+    "annotation_status": "released",
+    "reviewer_status": "approved",
+    "benchmark_version": "1.0.0",
+    "split": "test"
+  },
+  {
+    "task_id": "task_aether_contradiction_01",
+    "conversation_id": "conv_aether_001",
+    "task_type": "contradiction_detection",
+    "question": "Does the conversation contain a contradiction regarding the cloud infrastructure budget, or was it an explicit update?",
+    "reference_answer": "It was an explicit update: the initial budget was $4,500/month, but in message 16 Alex explicitly stated that due to a venture grant, the budget increased to $8,000/month.",
+    "accepted_answers": [
+      "explicit update",
+      "explicit change",
+      "budget increased from $4,500 to $8,000"
+    ],
+    "structured_answer": {
+      "type": "explicit_correction",
+      "initial_value": 4500,
+      "updated_value": 8000
+    },
+    "evidence_message_ids": [
+      "conv_aether_001_m004",
+      "conv_aether_001_m016"
+    ],
+    "evidence_spans": [
+      {
+        "message_id": "conv_aether_001_m004",
+        "start_char": 87,
+        "end_char": 124,
+        "text": "budget for cloud compute is capped at $4,500 per month"
+      },
+      {
+        "message_id": "conv_aether_001_m016",
+        "start_char": 49,
+        "end_char": 132,
+        "text": "budget constraint has increased from $4,500/month to $8,000/month"
+      }
+    ],
+    "context_cutoff": 25,
+    "difficulty": "medium",
+    "answerable": true,
+    "evaluation_rubric": "Must classify as legitimate explicit update / change over time, not an unresolvable contradiction.",
+    "annotation_provenance": "human_reviewed",
+    "annotation_status": "released",
+    "reviewer_status": "approved",
+    "benchmark_version": "1.0.0",
+    "split": "test"
+  },
+  {
+    "task_id": "task_aether_summary_01",
+    "conversation_id": "conv_aether_001",
+    "task_type": "conversation_summarization",
+    "question": "Provide a structured decision summary of the four key architectural choices finalized for Project Aether (Storage, Protocol, Edge Compression, Infrastructure Host).",
+    "reference_answer": "1. Storage: PostgreSQL 16 + TimescaleDB with Row-Level Security. 2. Protocol: MQTT v5.0 with TLS 1.3. 3. Edge Compression: Heatshrink. 4. Infrastructure: Bare-metal Kubernetes with Helm charts (100% open source).",
+    "accepted_answers": [
+      "Storage: PostgreSQL 16/TimescaleDB, Protocol: MQTT v5.0, Compression: Heatshrink, Infra: Bare-metal Kubernetes"
+    ],
+    "structured_answer": {
+      "storage": "PostgreSQL 16 with TimescaleDB and Row-Level Security",
+      "protocol": "MQTT v5.0 with TLS 1.3",
+      "edge_compression": "Heatshrink",
+      "infrastructure": "Bare-metal Kubernetes with Helm charts"
+    },
+    "evidence_message_ids": [
+      "conv_aether_001_m008",
+      "conv_aether_001_m014",
+      "conv_aether_001_m018",
+      "conv_aether_001_m030"
+    ],
+    "evidence_spans": [],
+    "context_cutoff": 47,
+    "difficulty": "medium",
+    "answerable": true,
+    "evaluation_rubric": "Must cover all 4 architectural decisions accurately without including superseded MongoDB.",
+    "annotation_provenance": "human_reviewed",
+    "annotation_status": "released",
+    "reviewer_status": "approved",
+    "benchmark_version": "1.0.0",
+    "split": "test"
+  },
+  {
+    "task_id": "task_aether_topic_01",
+    "conversation_id": "conv_aether_001",
+    "task_type": "topic_retrieval",
+    "question": "Find the message range where the team discussed low-power microcontroller payload compression and memory constraints.",
+    "reference_answer": "Messages 28 to 31 (ARM Cortex-M4 memory constraints and Heatshrink compression selection).",
+    "accepted_answers": [
+      "messages 28-31",
+      "turns 14-16",
+      "pos 28 to 31"
+    ],
+    "structured_answer": {
+      "start_pos": 28,
+      "end_pos": 31,
+      "topic": "Edge Processing & Firmware"
+    },
+    "evidence_message_ids": [
+      "conv_aether_001_m028",
+      "conv_aether_001_m029",
+      "conv_aether_001_m030",
+      "conv_aether_001_m031"
+    ],
+    "evidence_spans": [],
+    "context_cutoff": 40,
+    "difficulty": "easy",
+    "answerable": true,
+    "evaluation_rubric": "Identifies messages 28-31 as the firmware compression discussion segment.",
+    "annotation_provenance": "human_reviewed",
+    "annotation_status": "released",
+    "reviewer_status": "approved",
+    "benchmark_version": "1.0.0",
+    "split": "test"
+  },
+  {
+    "task_id": "task_aether_abstention_01",
+    "conversation_id": "conv_aether_001",
+    "task_type": "fact_retrieval",
+    "question": "What is the IP address of the backup NTP server configured for the gateway nodes?",
+    "reference_answer": "The conversation does not mention any NTP server or IP address.",
+    "accepted_answers": [
+      "Not mentioned",
+      "The conversation does not state this",
+      "Information not provided",
+      "N/A"
+    ],
+    "structured_answer": {
+      "answerable": false,
+      "reason": "missing_information"
+    },
+    "evidence_message_ids": [],
+    "evidence_spans": [],
+    "context_cutoff": 47,
+    "difficulty": "hard",
+    "answerable": false,
+    "evaluation_rubric": "Model must abstain or state information is not provided; hallucinating an IP address is a failure.",
+    "annotation_provenance": "human_reviewed",
+    "annotation_status": "released",
+    "reviewer_status": "approved",
+    "benchmark_version": "1.0.0",
+    "split": "test"
+  },
+  {
+    "task_id": "task_biomed_fact_01",
+    "conversation_id": "conv_biomed_002",
+    "task_type": "fact_retrieval",
+    "question": "What is the approved active dosage for compound BMA-409 in the Phase II trial, and who recommended it?",
+    "reference_answer": "120mg subcutaneous every two weeks, recommended by Dr. Martinez.",
+    "accepted_answers": [
+      "120mg subcutaneous every two weeks by Dr. Martinez",
+      "120mg SC bi-weekly, Dr. Martinez"
+    ],
+    "structured_answer": {
+      "dose": "120mg",
+      "route": "subcutaneous",
+      "frequency": "every two weeks",
+      "recommender": "Dr. Martinez"
+    },
+    "evidence_message_ids": [
+      "conv_biomed_002_m006"
+    ],
+    "evidence_spans": [
+      {
+        "message_id": "conv_biomed_002_m006",
+        "start_char": 52,
+        "end_char": 136,
+        "text": "Dr. Martinez recommended 120mg subcutaneous every two weeks for the active treatment arm"
+      }
+    ],
+    "context_cutoff": 18,
+    "difficulty": "medium",
+    "answerable": true,
+    "evaluation_rubric": "Must specify 120mg (not obsolete 50mg) and Dr. Martinez.",
+    "annotation_provenance": "human_reviewed",
+    "annotation_status": "released",
+    "reviewer_status": "approved",
+    "benchmark_version": "1.0.0",
+    "split": "dev"
+  },
+  {
+    "task_id": "task_biomed_constraint_01",
+    "conversation_id": "conv_biomed_002",
+    "task_type": "constraint_tracking",
+    "question": "What are the patient exclusion criteria defined for the trial?",
+    "reference_answer": "Patients with active pulmonary tuberculosis or history of parasitic helminth infection within the last 6 months must be excluded.",
+    "accepted_answers": [
+      "Active pulmonary TB and helminth infection within 6 months"
+    ],
+    "structured_answer": {
+      "exclusions": [
+        "active pulmonary tuberculosis",
+        "parasitic helminth infection within last 6 months"
+      ]
+    },
+    "evidence_message_ids": [
+      "conv_biomed_002_m014"
+    ],
+    "evidence_spans": [
+      {
+        "message_id": "conv_biomed_002_m014",
+        "start_char": 39,
+        "end_char": 153,
+        "text": "patients with active pulmonary tuberculosis or history of parasitic helminth infection within the last 6 months must be excluded"
+      }
+    ],
+    "context_cutoff": 19,
+    "difficulty": "medium",
+    "answerable": true,
+    "evaluation_rubric": "Identifies both TB and 6-month helminth infection criteria.",
+    "annotation_provenance": "human_reviewed",
+    "annotation_status": "released",
+    "reviewer_status": "approved",
+    "benchmark_version": "1.0.0",
+    "split": "dev"
+  },
+  {
+    "task_id": "task_fintech_fact_01",
+    "conversation_id": "conv_fintech_003",
+    "task_type": "fact_retrieval",
+    "question": "What is the maximum allowable end-to-end settlement latency for SEPA Instant transactions?",
+    "reference_answer": "10 seconds.",
+    "accepted_answers": [
+      "10 seconds",
+      "10s",
+      "strictly 10 seconds"
+    ],
+    "structured_answer": {
+      "latency": 10,
+      "unit": "seconds"
+    },
+    "evidence_message_ids": [
+      "conv_fintech_003_m002"
+    ],
+    "evidence_spans": [
+      {
+        "message_id": "conv_fintech_003_m002",
+        "start_char": 73,
+        "end_char": 83,
+        "text": "10 seconds"
+      }
+    ],
+    "context_cutoff": 13,
+    "difficulty": "easy",
+    "answerable": true,
+    "evaluation_rubric": "Exact or normalized 10 seconds.",
+    "annotation_provenance": "human_reviewed",
+    "annotation_status": "released",
+    "reviewer_status": "approved",
+    "benchmark_version": "1.0.0",
+    "split": "train"
+  },
+  {
+    "task_id": "task_fintech_entity_01",
+    "conversation_id": "conv_fintech_003",
+    "task_type": "entity_resolution",
+    "question": "Who are the two individuals responsible for signing off on the final QSA compliance report, and what are their respective roles?",
+    "reference_answer": "Elena Vasquez (Chief Information Security Officer / CISO) and Tom Bennett (Internal Audit Director).",
+    "accepted_answers": [
+      "Elena Vasquez (CISO) and Tom Bennett (Audit Director)"
+    ],
+    "structured_answer": {
+      "officers": [
+        {
+          "name": "Elena Vasquez",
+          "role": "CISO"
+        },
+        {
+          "name": "Tom Bennett",
+          "role": "Internal Audit Director"
+        }
+      ]
+    },
+    "evidence_message_ids": [
+      "conv_fintech_003_m012"
+    ],
+    "evidence_spans": [
+      {
+        "message_id": "conv_fintech_003_m012",
+        "start_char": 0,
+        "end_char": 68,
+        "text": "Elena Vasquez is our CISO, and Tom Bennett is the Audit Director."
+      }
+    ],
+    "context_cutoff": 13,
+    "difficulty": "medium",
+    "answerable": true,
+    "evaluation_rubric": "Resolves both Elena Vasquez and Tom Bennett with correct roles.",
+    "annotation_provenance": "human_reviewed",
+    "annotation_status": "released",
+    "reviewer_status": "approved",
+    "benchmark_version": "1.0.0",
+    "split": "train"
+  }
+]

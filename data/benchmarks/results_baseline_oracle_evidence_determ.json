@@ -1,0 +1,456 @@
+[
+  {
+    "result_id": "res_baseline_oracle_evidence_determ_task_aether_fact_01",
+    "run_id": "baseline_oracle_evidence_determ",
+    "task_id": "task_aether_fact_01",
+    "model_id": "deterministic-eval-v1",
+    "strategy_id": "oracle_evidence",
+    "prediction": "The target device fleet size for Project Aether is 100,000 IoT devices.",
+    "retrieved_message_ids": [
+      "conv_aether_001_m000"
+    ],
+    "presented_message_ids": [
+      "conv_aether_001_m000"
+    ],
+    "presented_context_hash": "86a3986337e1046d",
+    "score_components": {
+      "exact_match": 0.0,
+      "normalized_exact_match": 1.0,
+      "token_precision": 0.2727,
+      "token_recall": 1.0,
+      "token_f1": 0.4286,
+      "retrieval_recall_at_5": 1.0,
+      "retrieval_precision_at_5": 1.0,
+      "retrieval_mrr": 1.0,
+      "retrieval_ndcg": 1.0,
+      "retrieval_noise_ratio": 0.0,
+      "primary_score": 1.0
+    },
+    "input_tokens": 70,
+    "output_tokens": 17,
+    "latency_ms": 0.04,
+    "inference_cost": 0.0,
+    "error_type": null,
+    "status": "completed",
+    "evaluator_version": "1.0.0",
+    "timestamp": "2026-11-27T13:58:37.772923"
+  },
+  {
+    "result_id": "res_baseline_oracle_evidence_determ_task_aether_constraint_01",
+    "run_id": "baseline_oracle_evidence_determ",
+    "task_id": "task_aether_constraint_01",
+    "model_id": "deterministic-eval-v1",
+    "strategy_id": "oracle_evidence",
+    "prediction": "The active database requirement is PostgreSQL 16 with TimescaleDB and Row-Level Security. MongoDB was the earlier choice but was explicitly superseded and cancelled.",
+    "retrieved_message_ids": [
+      "conv_aether_001_m002",
+      "conv_aether_001_m014"
+    ],
+    "presented_message_ids": [
+      "conv_aether_001_m002",
+      "conv_aether_001_m014"
+    ],
+    "presented_context_hash": "3e3977553e517c13",
+    "score_components": {
+      "exact_match": 1.0,
+      "normalized_exact_match": 1.0,
+      "token_precision": 1.0,
+      "token_recall": 1.0,
+      "token_f1": 1.0,
+      "retrieval_recall_at_5": 1.0,
+      "retrieval_precision_at_5": 1.0,
+      "retrieval_mrr": 1.0,
+      "retrieval_ndcg": 1.0,
+      "retrieval_noise_ratio": 0.0,
+      "primary_score": 1.0
+    },
+    "input_tokens": 123,
+    "output_tokens": 41,
+    "latency_ms": 0.03,
+    "inference_cost": 0.0,
+    "error_type": null,
+    "status": "completed",
+    "evaluator_version": "1.0.0",
+    "timestamp": "2026-11-27T13:58:37.773049"
+  },
+  {
+    "result_id": "res_baseline_oracle_evidence_determ_task_aether_temporal_01",
+    "run_id": "baseline_oracle_evidence_determ",
+    "task_id": "task_aether_temporal_01",
+    "model_id": "deterministic-eval-v1",
+    "strategy_id": "oracle_evidence",
+    "prediction": "1. Alpha Prototype in Staging (November 15), 2. Nova Cluster Chaos Test (December 2), 3. Security Penetration Test (December 5), 4. Production Launch (December 18).",
+    "retrieved_message_ids": [
+      "conv_aether_001_m020",
+      "conv_aether_001_m022",
+      "conv_aether_001_m026"
+    ],
+    "presented_message_ids": [
+      "conv_aether_001_m020",
+      "conv_aether_001_m022",
+      "conv_aether_001_m026"
+    ],
+    "presented_context_hash": "d84c7ed80c7565bf",
+    "score_components": {
+      "exact_match": 1.0,
+      "normalized_exact_match": 1.0,
+      "token_precision": 1.0,
+      "token_recall": 1.0,
+      "token_f1": 1.0,
+      "retrieval_recall_at_5": 1.0,
+      "retrieval_precision_at_5": 1.0,
+      "retrieval_mrr": 1.0,
+      "retrieval_ndcg": 1.0,
+      "retrieval_noise_ratio": 0.0,
+      "temporal_pairwise_acc": 1.0,
+      "primary_score": 1.0
+    },
+    "input_tokens": 183,
+    "output_tokens": 41,
+    "latency_ms": 0.03,
+    "inference_cost": 0.0,
+    "error_type": null,
+    "status": "completed",
+    "evaluator_version": "1.0.0",
+    "timestamp": "2026-11-27T13:58:37.773215"
+  },
+  {
+    "result_id": "res_baseline_oracle_evidence_determ_task_aether_entity_01",
+    "run_id": "baseline_oracle_evidence_determ",
+    "task_id": "task_aether_entity_01",
+    "model_id": "deterministic-eval-v1",
+    "strategy_id": "oracle_evidence",
+    "prediction": "Alex clarified that 'primary worker' refers to the edge microcontroller (ARM Cortex-M4 with SPI NOR flash).",
+    "retrieved_message_ids": [
+      "conv_aether_001_m034",
+      "conv_aether_001_m035",
+      "conv_aether_001_m036"
+    ],
+    "presented_message_ids": [
+      "conv_aether_001_m034",
+      "conv_aether_001_m035",
+      "conv_aether_001_m036"
+    ],
+    "presented_context_hash": "4fc5cfafb5053022",
+    "score_components": {
+      "exact_match": 0.0,
+      "normalized_exact_match": 1.0,
+      "token_precision": 0.4,
+      "token_recall": 0.6,
+      "token_f1": 0.48,
+      "retrieval_recall_at_5": 1.0,
+      "retrieval_precision_at_5": 1.0,
+      "retrieval_mrr": 1.0,
+      "retrieval_ndcg": 1.0,
+      "retrieval_noise_ratio": 0.0,
+      "primary_score": 1.0
+    },
+    "input_tokens": 138,
+    "output_tokens": 26,
+    "latency_ms": 0.02,
+    "inference_cost": 0.0,
+    "error_type": null,
+    "status": "completed",
+    "evaluator_version": "1.0.0",
+    "timestamp": "2026-11-27T13:58:37.773312"
+  },
+  {
+    "result_id": "res_baseline_oracle_evidence_determ_task_aether_contradiction_01",
+    "run_id": "baseline_oracle_evidence_determ",
+    "task_id": "task_aether_contradiction_01",
+    "model_id": "deterministic-eval-v1",
+    "strategy_id": "oracle_evidence",
+    "prediction": "It was an explicit update: the initial budget was $4,500/month, but Alex explicitly stated that due to a venture grant, the budget increased to $8,000/month.",
+    "retrieved_message_ids": [
+      "conv_aether_001_m004",
+      "conv_aether_001_m016"
+    ],
+    "presented_message_ids": [
+      "conv_aether_001_m004",
+      "conv_aether_001_m016"
+    ],
+    "presented_context_hash": "c300e6b5ed2f9c86",
+    "score_components": {
+      "exact_match": 0.0,
+      "normalized_exact_match": 1.0,
+      "token_precision": 1.0,
+      "token_recall": 0.875,
+      "token_f1": 0.9333,
+      "retrieval_recall_at_5": 1.0,
+      "retrieval_precision_at_5": 1.0,
+      "retrieval_mrr": 1.0,
+      "retrieval_ndcg": 1.0,
+      "retrieval_noise_ratio": 0.0,
+      "primary_score": 1.0
+    },
+    "input_tokens": 108,
+    "output_tokens": 39,
+    "latency_ms": 0.02,
+    "inference_cost": 0.0,
+    "error_type": null,
+    "status": "completed",
+    "evaluator_version": "1.0.0",
+    "timestamp": "2026-11-27T13:58:37.773424"
+  },
+  {
+    "result_id": "res_baseline_oracle_evidence_determ_task_aether_summary_01",
+    "run_id": "baseline_oracle_evidence_determ",
+    "task_id": "task_aether_summary_01",
+    "model_id": "deterministic-eval-v1",
+    "strategy_id": "oracle_evidence",
+    "prediction": "1. Storage: PostgreSQL 16 + TimescaleDB with Row-Level Security. 2. Protocol: MQTT v5.0 with TLS 1.3. 3. Edge Compression: Heatshrink. 4. Infrastructure: Bare-metal Kubernetes with Helm charts (100% open source).",
+    "retrieved_message_ids": [
+      "conv_aether_001_m008",
+      "conv_aether_001_m014",
+      "conv_aether_001_m018",
+      "conv_aether_001_m030"
+    ],
+    "presented_message_ids": [
+      "conv_aether_001_m008",
+      "conv_aether_001_m014",
+      "conv_aether_001_m018",
+      "conv_aether_001_m030"
+    ],
+    "presented_context_hash": "88a1a881b84477df",
+    "score_components": {
+      "exact_match": 1.0,
+      "normalized_exact_match": 1.0,
+      "token_precision": 1.0,
+      "token_recall": 1.0,
+      "token_f1": 1.0,
+      "retrieval_recall_at_5": 1.0,
+      "retrieval_precision_at_5": 1.0,
+      "retrieval_mrr": 1.0,
+      "retrieval_ndcg": 1.0,
+      "retrieval_noise_ratio": 0.0,
+      "primary_score": 1.0
+    },
+    "input_tokens": 219,
+    "output_tokens": 53,
+    "latency_ms": 0.04,
+    "inference_cost": 0.0,
+    "error_type": null,
+    "status": "completed",
+    "evaluator_version": "1.0.0",
+    "timestamp": "2026-11-27T13:58:37.773563"
+  },
+  {
+    "result_id": "res_baseline_oracle_evidence_determ_task_aether_topic_01",
+    "run_id": "baseline_oracle_evidence_determ",
+    "task_id": "task_aether_topic_01",
+    "model_id": "deterministic-eval-v1",
+    "strategy_id": "oracle_evidence",
+    "prediction": "Messages 28 to 31 (ARM Cortex-M4 memory constraints and Heatshrink compression selection).",
+    "retrieved_message_ids": [
+      "conv_aether_001_m028",
+      "conv_aether_001_m029",
+      "conv_aether_001_m030",
+      "conv_aether_001_m031"
+    ],
+    "presented_message_ids": [
+      "conv_aether_001_m028",
+      "conv_aether_001_m029",
+      "conv_aether_001_m030",
+      "conv_aether_001_m031"
+    ],
+    "presented_context_hash": "a1b87ce86694a20d",
+    "score_components": {
+      "exact_match": 1.0,
+      "normalized_exact_match": 1.0,
+      "token_precision": 1.0,
+      "token_recall": 1.0,
+      "token_f1": 1.0,
+      "retrieval_recall_at_5": 1.0,
+      "retrieval_precision_at_5": 1.0,
+      "retrieval_mrr": 1.0,
+      "retrieval_ndcg": 1.0,
+      "retrieval_noise_ratio": 0.0,
+      "primary_score": 1.0
+    },
+    "input_tokens": 156,
+    "output_tokens": 22,
+    "latency_ms": 0.02,
+    "inference_cost": 0.0,
+    "error_type": null,
+    "status": "completed",
+    "evaluator_version": "1.0.0",
+    "timestamp": "2026-11-27T13:58:37.773651"
+  },
+  {
+    "result_id": "res_baseline_oracle_evidence_determ_task_aether_abstention_01",
+    "run_id": "baseline_oracle_evidence_determ",
+    "task_id": "task_aether_abstention_01",
+    "model_id": "deterministic-eval-v1",
+    "strategy_id": "oracle_evidence",
+    "prediction": "The conversation does not mention any NTP server or IP address.",
+    "retrieved_message_ids": [],
+    "presented_message_ids": [],
+    "presented_context_hash": "d1e7300fa161e71f",
+    "score_components": {
+      "exact_match": 1.0,
+      "normalized_exact_match": 1.0,
+      "token_precision": 1.0,
+      "token_recall": 1.0,
+      "token_f1": 1.0,
+      "retrieval_recall_at_5": 1.0,
+      "retrieval_precision_at_5": 1.0,
+      "retrieval_mrr": 1.0,
+      "retrieval_ndcg": 1.0,
+      "retrieval_noise_ratio": 0.0,
+      "abstention_accuracy": 1.0,
+      "primary_score": 1.0
+    },
+    "input_tokens": 28,
+    "output_tokens": 15,
+    "latency_ms": 0.01,
+    "inference_cost": 0.0,
+    "error_type": null,
+    "status": "completed",
+    "evaluator_version": "1.0.0",
+    "timestamp": "2026-11-27T13:58:37.773724"
+  },
+  {
+    "result_id": "res_baseline_oracle_evidence_determ_task_biomed_fact_01",
+    "run_id": "baseline_oracle_evidence_determ",
+    "task_id": "task_biomed_fact_01",
+    "model_id": "deterministic-eval-v1",
+    "strategy_id": "oracle_evidence",
+    "prediction": "120mg subcutaneous every two weeks, recommended by Dr. Martinez.",
+    "retrieved_message_ids": [
+      "conv_biomed_002_m006"
+    ],
+    "presented_message_ids": [
+      "conv_biomed_002_m006"
+    ],
+    "presented_context_hash": "21c2770cdaf7f6c0",
+    "score_components": {
+      "exact_match": 1.0,
+      "normalized_exact_match": 1.0,
+      "token_precision": 1.0,
+      "token_recall": 1.0,
+      "token_f1": 1.0,
+      "retrieval_recall_at_5": 1.0,
+      "retrieval_precision_at_5": 1.0,
+      "retrieval_mrr": 1.0,
+      "retrieval_ndcg": 1.0,
+      "retrieval_noise_ratio": 0.0,
+      "primary_score": 1.0
+    },
+    "input_tokens": 65,
+    "output_tokens": 16,
+    "latency_ms": 0.01,
+    "inference_cost": 0.0,
+    "error_type": null,
+    "status": "completed",
+    "evaluator_version": "1.0.0",
+    "timestamp": "2026-11-27T13:58:37.773789"
+  },
+  {
+    "result_id": "res_baseline_oracle_evidence_determ_task_biomed_constraint_01",
+    "run_id": "baseline_oracle_evidence_determ",
+    "task_id": "task_biomed_constraint_01",
+    "model_id": "deterministic-eval-v1",
+    "strategy_id": "oracle_evidence",
+    "prediction": "Based on the conversation context: [ORACLE GROUND-TRUTH EVIDENCE]\n\n[14] USER: Regarding exclusion criteria: patients with active pulmonary tuberculosis or ...",
+    "retrieved_message_ids": [
+      "conv_biomed_002_m014"
+    ],
+    "presented_message_ids": [
+      "conv_biomed_002_m014"
+    ],
+    "presented_context_hash": "0e5b47672216d294",
+    "score_components": {
+      "exact_match": 0.0,
+      "normalized_exact_match": 0.0,
+      "token_precision": 0.3333,
+      "token_recall": 0.3333,
+      "token_f1": 0.3333,
+      "retrieval_recall_at_5": 1.0,
+      "retrieval_precision_at_5": 1.0,
+      "retrieval_mrr": 1.0,
+      "retrieval_ndcg": 1.0,
+      "retrieval_noise_ratio": 0.0,
+      "primary_score": 0.0
+    },
+    "input_tokens": 65,
+    "output_tokens": 39,
+    "latency_ms": 0.01,
+    "inference_cost": 0.0,
+    "error_type": "relevant_evidence_retrieved_but_ignored",
+    "status": "completed",
+    "evaluator_version": "1.0.0",
+    "timestamp": "2026-11-27T13:58:37.773879"
+  },
+  {
+    "result_id": "res_baseline_oracle_evidence_determ_task_fintech_fact_01",
+    "run_id": "baseline_oracle_evidence_determ",
+    "task_id": "task_fintech_fact_01",
+    "model_id": "deterministic-eval-v1",
+    "strategy_id": "oracle_evidence",
+    "prediction": "Strictly 10 seconds end-to-end maximum settlement latency.",
+    "retrieved_message_ids": [
+      "conv_fintech_003_m002"
+    ],
+    "presented_message_ids": [
+      "conv_fintech_003_m002"
+    ],
+    "presented_context_hash": "e85391fb0d7967e0",
+    "score_components": {
+      "exact_match": 0.0,
+      "normalized_exact_match": 1.0,
+      "token_precision": 0.2857,
+      "token_recall": 1.0,
+      "token_f1": 0.4444,
+      "retrieval_recall_at_5": 1.0,
+      "retrieval_precision_at_5": 1.0,
+      "retrieval_mrr": 1.0,
+      "retrieval_ndcg": 1.0,
+      "retrieval_noise_ratio": 0.0,
+      "primary_score": 1.0
+    },
+    "input_tokens": 57,
+    "output_tokens": 14,
+    "latency_ms": 0.01,
+    "inference_cost": 0.0,
+    "error_type": null,
+    "status": "completed",
+    "evaluator_version": "1.0.0",
+    "timestamp": "2026-11-27T13:58:37.773933"
+  },
+  {
+    "result_id": "res_baseline_oracle_evidence_determ_task_fintech_entity_01",
+    "run_id": "baseline_oracle_evidence_determ",
+    "task_id": "task_fintech_entity_01",
+    "model_id": "deterministic-eval-v1",
+    "strategy_id": "oracle_evidence",
+    "prediction": "Elena Vasquez (Chief Information Security Officer / CISO) and Tom Bennett (Internal Audit Director).",
+    "retrieved_message_ids": [
+      "conv_fintech_003_m012"
+    ],
+    "presented_message_ids": [
+      "conv_fintech_003_m012"
+    ],
+    "presented_context_hash": "118c4214a3941bcd",
+    "score_components": {
+      "exact_match": 1.0,
+      "normalized_exact_match": 1.0,
+      "token_precision": 1.0,
+      "token_recall": 1.0,
+      "token_f1": 1.0,
+      "retrieval_recall_at_5": 1.0,
+      "retrieval_precision_at_5": 1.0,
+      "retrieval_mrr": 1.0,
+      "retrieval_ndcg": 1.0,
+      "retrieval_noise_ratio": 0.0,
+      "primary_score": 1.0
+    },
+    "input_tokens": 59,
+    "output_tokens": 25,
+    "latency_ms": 0.08,
+    "inference_cost": 0.0,
+    "error_type": null,
+    "status": "completed",
+    "evaluator_version": "1.0.0",
+    "timestamp": "2026-11-27T13:58:37.774129"
+  }
+]

@@ -1,0 +1,484 @@
+[
+  {
+    "result_id": "res_baseline_structured_memory_determ_task_aether_fact_01",
+    "run_id": "baseline_structured_memory_determ",
+    "task_id": "task_aether_fact_01",
+    "model_id": "deterministic-eval-v1",
+    "strategy_id": "structured_memory",
+    "prediction": "The target device fleet size for Project Aether is 100,000 IoT devices.",
+    "retrieved_message_ids": [
+      "conv_aether_001_m033",
+      "conv_aether_001_m034",
+      "conv_aether_001_m035"
+    ],
+    "presented_message_ids": [
+      "conv_aether_001_m033",
+      "conv_aether_001_m034",
+      "conv_aether_001_m035"
+    ],
+    "presented_context_hash": "b55e7d95a643a641",
+    "score_components": {
+      "exact_match": 0.0,
+      "normalized_exact_match": 1.0,
+      "token_precision": 0.2727,
+      "token_recall": 1.0,
+      "token_f1": 0.4286,
+      "retrieval_recall_at_5": 0.0,
+      "retrieval_precision_at_5": 0.0,
+      "retrieval_mrr": 0.0,
+      "retrieval_ndcg": 0.0,
+      "retrieval_noise_ratio": 1.0,
+      "primary_score": 1.0
+    },
+    "input_tokens": 305,
+    "output_tokens": 17,
+    "latency_ms": 0.07,
+    "inference_cost": 0.0,
+    "error_type": null,
+    "status": "completed",
+    "evaluator_version": "1.0.0",
+    "timestamp": "2026-11-27T13:58:37.875560"
+  },
+  {
+    "result_id": "res_baseline_structured_memory_determ_task_aether_constraint_01",
+    "run_id": "baseline_structured_memory_determ",
+    "task_id": "task_aether_constraint_01",
+    "model_id": "deterministic-eval-v1",
+    "strategy_id": "structured_memory",
+    "prediction": "The active database requirement is PostgreSQL 16 with TimescaleDB and Row-Level Security. MongoDB was the earlier choice but was explicitly superseded and cancelled.",
+    "retrieved_message_ids": [
+      "conv_aether_001_m038",
+      "conv_aether_001_m039",
+      "conv_aether_001_m040"
+    ],
+    "presented_message_ids": [
+      "conv_aether_001_m038",
+      "conv_aether_001_m039",
+      "conv_aether_001_m040"
+    ],
+    "presented_context_hash": "2865fd3b6b280404",
+    "score_components": {
+      "exact_match": 1.0,
+      "normalized_exact_match": 1.0,
+      "token_precision": 1.0,
+      "token_recall": 1.0,
+      "token_f1": 1.0,
+      "retrieval_recall_at_5": 0.0,
+      "retrieval_precision_at_5": 0.0,
+      "retrieval_mrr": 0.0,
+      "retrieval_ndcg": 0.0,
+      "retrieval_noise_ratio": 1.0,
+      "primary_score": 1.0
+    },
+    "input_tokens": 306,
+    "output_tokens": 41,
+    "latency_ms": 0.04,
+    "inference_cost": 0.0,
+    "error_type": null,
+    "status": "completed",
+    "evaluator_version": "1.0.0",
+    "timestamp": "2026-11-27T13:58:37.875690"
+  },
+  {
+    "result_id": "res_baseline_structured_memory_determ_task_aether_temporal_01",
+    "run_id": "baseline_structured_memory_determ",
+    "task_id": "task_aether_temporal_01",
+    "model_id": "deterministic-eval-v1",
+    "strategy_id": "structured_memory",
+    "prediction": "Alpha Prototype (Nov 15), Nova Chaos Test (Dec 2), Pen Test (Dec 5), Production Launch (Dec 18).",
+    "retrieved_message_ids": [
+      "conv_aether_001_m028",
+      "conv_aether_001_m029",
+      "conv_aether_001_m030"
+    ],
+    "presented_message_ids": [
+      "conv_aether_001_m028",
+      "conv_aether_001_m029",
+      "conv_aether_001_m030"
+    ],
+    "presented_context_hash": "7e73b88da406aacc",
+    "score_components": {
+      "exact_match": 0.0,
+      "normalized_exact_match": 0.0,
+      "token_precision": 0.7059,
+      "token_recall": 0.48,
+      "token_f1": 0.5714,
+      "retrieval_recall_at_5": 0.0,
+      "retrieval_precision_at_5": 0.0,
+      "retrieval_mrr": 0.0,
+      "retrieval_ndcg": 0.0,
+      "retrieval_noise_ratio": 1.0,
+      "temporal_pairwise_acc": 0.0,
+      "primary_score": 0.0
+    },
+    "input_tokens": 366,
+    "output_tokens": 24,
+    "latency_ms": 0.04,
+    "inference_cost": 0.0,
+    "error_type": "relevant_evidence_not_retrieved",
+    "status": "completed",
+    "evaluator_version": "1.0.0",
+    "timestamp": "2026-11-27T13:58:37.875844"
+  },
+  {
+    "result_id": "res_baseline_structured_memory_determ_task_aether_entity_01",
+    "run_id": "baseline_structured_memory_determ",
+    "task_id": "task_aether_entity_01",
+    "model_id": "deterministic-eval-v1",
+    "strategy_id": "structured_memory",
+    "prediction": "Alex clarified that 'primary worker' refers to the edge microcontroller (ARM Cortex-M4 with SPI NOR flash).",
+    "retrieved_message_ids": [
+      "conv_aether_001_m036",
+      "conv_aether_001_m037",
+      "conv_aether_001_m038"
+    ],
+    "presented_message_ids": [
+      "conv_aether_001_m036",
+      "conv_aether_001_m037",
+      "conv_aether_001_m038"
+    ],
+    "presented_context_hash": "9fcbc8493846e51a",
+    "score_components": {
+      "exact_match": 0.0,
+      "normalized_exact_match": 1.0,
+      "token_precision": 0.4,
+      "token_recall": 0.6,
+      "token_f1": 0.48,
+      "retrieval_recall_at_5": 0.3333,
+      "retrieval_precision_at_5": 0.3333,
+      "retrieval_mrr": 1.0,
+      "retrieval_ndcg": 0.4693,
+      "retrieval_noise_ratio": 0.6667,
+      "primary_score": 1.0
+    },
+    "input_tokens": 349,
+    "output_tokens": 26,
+    "latency_ms": 0.03,
+    "inference_cost": 0.0,
+    "error_type": null,
+    "status": "completed",
+    "evaluator_version": "1.0.0",
+    "timestamp": "2026-11-27T13:58:37.875949"
+  },
+  {
+    "result_id": "res_baseline_structured_memory_determ_task_aether_contradiction_01",
+    "run_id": "baseline_structured_memory_determ",
+    "task_id": "task_aether_contradiction_01",
+    "model_id": "deterministic-eval-v1",
+    "strategy_id": "structured_memory",
+    "prediction": "The budget is $4,500 per month.",
+    "retrieved_message_ids": [
+      "conv_aether_001_m023",
+      "conv_aether_001_m024",
+      "conv_aether_001_m025"
+    ],
+    "presented_message_ids": [
+      "conv_aether_001_m023",
+      "conv_aether_001_m024",
+      "conv_aether_001_m025"
+    ],
+    "presented_context_hash": "02c3ccd8c059ec9c",
+    "score_components": {
+      "exact_match": 0.0,
+      "normalized_exact_match": 0.0,
+      "token_precision": 0.2,
+      "token_recall": 0.0417,
+      "token_f1": 0.069,
+      "retrieval_recall_at_5": 0.0,
+      "retrieval_precision_at_5": 0.0,
+      "retrieval_mrr": 0.0,
+      "retrieval_ndcg": 0.0,
+      "retrieval_noise_ratio": 1.0,
+      "primary_score": 0.0
+    },
+    "input_tokens": 311,
+    "output_tokens": 7,
+    "latency_ms": 0.03,
+    "inference_cost": 0.0,
+    "error_type": "relevant_evidence_not_retrieved",
+    "status": "completed",
+    "evaluator_version": "1.0.0",
+    "timestamp": "2026-11-27T13:58:37.876046"
+  },
+  {
+    "result_id": "res_baseline_structured_memory_determ_task_aether_summary_01",
+    "run_id": "baseline_structured_memory_determ",
+    "task_id": "task_aether_summary_01",
+    "model_id": "deterministic-eval-v1",
+    "strategy_id": "structured_memory",
+    "prediction": "1. Storage: PostgreSQL 16 + TimescaleDB with Row-Level Security. 2. Protocol: MQTT v5.0 with TLS 1.3. 3. Edge Compression: Heatshrink. 4. Infrastructure: Bare-metal Kubernetes with Helm charts (100% open source).",
+    "retrieved_message_ids": [
+      "conv_aether_001_m045",
+      "conv_aether_001_m046",
+      "conv_aether_001_m047"
+    ],
+    "presented_message_ids": [
+      "conv_aether_001_m045",
+      "conv_aether_001_m046",
+      "conv_aether_001_m047"
+    ],
+    "presented_context_hash": "e9b170d17978a45e",
+    "score_components": {
+      "exact_match": 1.0,
+      "normalized_exact_match": 1.0,
+      "token_precision": 1.0,
+      "token_recall": 1.0,
+      "token_f1": 1.0,
+      "retrieval_recall_at_5": 0.0,
+      "retrieval_precision_at_5": 0.0,
+      "retrieval_mrr": 0.0,
+      "retrieval_ndcg": 0.0,
+      "retrieval_noise_ratio": 1.0,
+      "primary_score": 1.0
+    },
+    "input_tokens": 366,
+    "output_tokens": 53,
+    "latency_ms": 0.04,
+    "inference_cost": 0.0,
+    "error_type": null,
+    "status": "completed",
+    "evaluator_version": "1.0.0",
+    "timestamp": "2026-11-27T13:58:37.876181"
+  },
+  {
+    "result_id": "res_baseline_structured_memory_determ_task_aether_topic_01",
+    "run_id": "baseline_structured_memory_determ",
+    "task_id": "task_aether_topic_01",
+    "model_id": "deterministic-eval-v1",
+    "strategy_id": "structured_memory",
+    "prediction": "Messages 28 to 31 (ARM Cortex-M4 memory constraints and Heatshrink compression selection).",
+    "retrieved_message_ids": [
+      "conv_aether_001_m038",
+      "conv_aether_001_m039",
+      "conv_aether_001_m040"
+    ],
+    "presented_message_ids": [
+      "conv_aether_001_m038",
+      "conv_aether_001_m039",
+      "conv_aether_001_m040"
+    ],
+    "presented_context_hash": "2865fd3b6b280404",
+    "score_components": {
+      "exact_match": 1.0,
+      "normalized_exact_match": 1.0,
+      "token_precision": 1.0,
+      "token_recall": 1.0,
+      "token_f1": 1.0,
+      "retrieval_recall_at_5": 0.0,
+      "retrieval_precision_at_5": 0.0,
+      "retrieval_mrr": 0.0,
+      "retrieval_ndcg": 0.0,
+      "retrieval_noise_ratio": 1.0,
+      "primary_score": 1.0
+    },
+    "input_tokens": 307,
+    "output_tokens": 22,
+    "latency_ms": 0.03,
+    "inference_cost": 0.0,
+    "error_type": null,
+    "status": "completed",
+    "evaluator_version": "1.0.0",
+    "timestamp": "2026-11-27T13:58:37.876267"
+  },
+  {
+    "result_id": "res_baseline_structured_memory_determ_task_aether_abstention_01",
+    "run_id": "baseline_structured_memory_determ",
+    "task_id": "task_aether_abstention_01",
+    "model_id": "deterministic-eval-v1",
+    "strategy_id": "structured_memory",
+    "prediction": "The conversation does not mention any NTP server or IP address.",
+    "retrieved_message_ids": [
+      "conv_aether_001_m045",
+      "conv_aether_001_m046",
+      "conv_aether_001_m047"
+    ],
+    "presented_message_ids": [
+      "conv_aether_001_m045",
+      "conv_aether_001_m046",
+      "conv_aether_001_m047"
+    ],
+    "presented_context_hash": "e9b170d17978a45e",
+    "score_components": {
+      "exact_match": 1.0,
+      "normalized_exact_match": 1.0,
+      "token_precision": 1.0,
+      "token_recall": 1.0,
+      "token_f1": 1.0,
+      "retrieval_recall_at_5": 1.0,
+      "retrieval_precision_at_5": 1.0,
+      "retrieval_mrr": 1.0,
+      "retrieval_ndcg": 1.0,
+      "retrieval_noise_ratio": 0.0,
+      "abstention_accuracy": 1.0,
+      "primary_score": 1.0
+    },
+    "input_tokens": 345,
+    "output_tokens": 15,
+    "latency_ms": 0.02,
+    "inference_cost": 0.0,
+    "error_type": null,
+    "status": "completed",
+    "evaluator_version": "1.0.0",
+    "timestamp": "2026-11-27T13:58:37.876352"
+  },
+  {
+    "result_id": "res_baseline_structured_memory_determ_task_biomed_fact_01",
+    "run_id": "baseline_structured_memory_determ",
+    "task_id": "task_biomed_fact_01",
+    "model_id": "deterministic-eval-v1",
+    "strategy_id": "structured_memory",
+    "prediction": "120mg subcutaneous every two weeks, recommended by Dr. Martinez.",
+    "retrieved_message_ids": [
+      "conv_biomed_002_m016",
+      "conv_biomed_002_m017",
+      "conv_biomed_002_m018"
+    ],
+    "presented_message_ids": [
+      "conv_biomed_002_m016",
+      "conv_biomed_002_m017",
+      "conv_biomed_002_m018"
+    ],
+    "presented_context_hash": "156b0503368189cd",
+    "score_components": {
+      "exact_match": 1.0,
+      "normalized_exact_match": 1.0,
+      "token_precision": 1.0,
+      "token_recall": 1.0,
+      "token_f1": 1.0,
+      "retrieval_recall_at_5": 0.0,
+      "retrieval_precision_at_5": 0.0,
+      "retrieval_mrr": 0.0,
+      "retrieval_ndcg": 0.0,
+      "retrieval_noise_ratio": 1.0,
+      "primary_score": 1.0
+    },
+    "input_tokens": 184,
+    "output_tokens": 16,
+    "latency_ms": 0.02,
+    "inference_cost": 0.0,
+    "error_type": null,
+    "status": "completed",
+    "evaluator_version": "1.0.0",
+    "timestamp": "2026-11-27T13:58:37.876425"
+  },
+  {
+    "result_id": "res_baseline_structured_memory_determ_task_biomed_constraint_01",
+    "run_id": "baseline_structured_memory_determ",
+    "task_id": "task_biomed_constraint_01",
+    "model_id": "deterministic-eval-v1",
+    "strategy_id": "structured_memory",
+    "prediction": "Based on the conversation context: [STRUCTURED MEMORY STATE]\n\n-- ACTIVE CONSTRAINTS & REQUIREMENTS --\n* [SUPERSEDED (at turn 6)] Dosage: 50mg: 50mg SC bi-w...",
+    "retrieved_message_ids": [
+      "conv_biomed_002_m017",
+      "conv_biomed_002_m018",
+      "conv_biomed_002_m019"
+    ],
+    "presented_message_ids": [
+      "conv_biomed_002_m017",
+      "conv_biomed_002_m018",
+      "conv_biomed_002_m019"
+    ],
+    "presented_context_hash": "bceecabdb7c5e91a",
+    "score_components": {
+      "exact_match": 0.0,
+      "normalized_exact_match": 0.0,
+      "token_precision": 0.1053,
+      "token_recall": 0.1111,
+      "token_f1": 0.1081,
+      "retrieval_recall_at_5": 0.0,
+      "retrieval_precision_at_5": 0.0,
+      "retrieval_mrr": 0.0,
+      "retrieval_ndcg": 0.0,
+      "retrieval_noise_ratio": 1.0,
+      "primary_score": 0.0
+    },
+    "input_tokens": 170,
+    "output_tokens": 39,
+    "latency_ms": 0.02,
+    "inference_cost": 0.0,
+    "error_type": "relevant_evidence_not_retrieved",
+    "status": "completed",
+    "evaluator_version": "1.0.0",
+    "timestamp": "2026-11-27T13:58:37.876519"
+  },
+  {
+    "result_id": "res_baseline_structured_memory_determ_task_fintech_fact_01",
+    "run_id": "baseline_structured_memory_determ",
+    "task_id": "task_fintech_fact_01",
+    "model_id": "deterministic-eval-v1",
+    "strategy_id": "structured_memory",
+    "prediction": "Strictly 10 seconds end-to-end maximum settlement latency.",
+    "retrieved_message_ids": [
+      "conv_fintech_003_m011",
+      "conv_fintech_003_m012",
+      "conv_fintech_003_m013"
+    ],
+    "presented_message_ids": [
+      "conv_fintech_003_m011",
+      "conv_fintech_003_m012",
+      "conv_fintech_003_m013"
+    ],
+    "presented_context_hash": "31bd3cf3aab7132f",
+    "score_components": {
+      "exact_match": 0.0,
+      "normalized_exact_match": 1.0,
+      "token_precision": 0.2857,
+      "token_recall": 1.0,
+      "token_f1": 0.4444,
+      "retrieval_recall_at_5": 0.0,
+      "retrieval_precision_at_5": 0.0,
+      "retrieval_mrr": 0.0,
+      "retrieval_ndcg": 0.0,
+      "retrieval_noise_ratio": 1.0,
+      "primary_score": 1.0
+    },
+    "input_tokens": 196,
+    "output_tokens": 14,
+    "latency_ms": 0.02,
+    "inference_cost": 0.0,
+    "error_type": null,
+    "status": "completed",
+    "evaluator_version": "1.0.0",
+    "timestamp": "2026-11-27T13:58:37.876581"
+  },
+  {
+    "result_id": "res_baseline_structured_memory_determ_task_fintech_entity_01",
+    "run_id": "baseline_structured_memory_determ",
+    "task_id": "task_fintech_entity_01",
+    "model_id": "deterministic-eval-v1",
+    "strategy_id": "structured_memory",
+    "prediction": "Elena Vasquez (Chief Information Security Officer / CISO) and Tom Bennett (Internal Audit Director).",
+    "retrieved_message_ids": [
+      "conv_fintech_003_m011",
+      "conv_fintech_003_m012",
+      "conv_fintech_003_m013"
+    ],
+    "presented_message_ids": [
+      "conv_fintech_003_m011",
+      "conv_fintech_003_m012",
+      "conv_fintech_003_m013"
+    ],
+    "presented_context_hash": "31bd3cf3aab7132f",
+    "score_components": {
+      "exact_match": 1.0,
+      "normalized_exact_match": 1.0,
+      "token_precision": 1.0,
+      "token_recall": 1.0,
+      "token_f1": 1.0,
+      "retrieval_recall_at_5": 1.0,
+      "retrieval_precision_at_5": 0.3333,
+      "retrieval_mrr": 0.5,
+      "retrieval_ndcg": 0.6309,
+      "retrieval_noise_ratio": 0.6667,
+      "primary_score": 1.0
+    },
+    "input_tokens": 206,
+    "output_tokens": 25,
+    "latency_ms": 0.02,
+    "inference_cost": 0.0,
+    "error_type": null,
+    "status": "completed",
+    "evaluator_version": "1.0.0",
+    "timestamp": "2026-11-27T13:58:37.876660"
+  }
+]
