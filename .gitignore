@@ -71,6 +71,23 @@ yarn-error.log*
 *google-services.json
 
 # Python
-venv
+.venv
+venv/
+ENV/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+*.db-shm
+*.db-wal
 
 PLAN.md
+
+.pnpm-store
+
+# Local benchmark state and one-off CLI output
+data/metadata.db
+data/benchmarks/results_cli_*.json
